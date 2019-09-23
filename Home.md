@@ -6,6 +6,8 @@ Sample run of exe:
 
 ![](https://github.com/cridder/bim360CacheCleanup/blob/master/img/2.png)
 
+![](https://github.com/cridder/bim360CacheCleanup/blob/master/img/3.png)
+
 ![](https://github.com/cridder/bim360CacheCleanup/blob/master/img/4.png)
 
 ![](https://github.com/cridder/bim360CacheCleanup/blob/master/img/5.png)
